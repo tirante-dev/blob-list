@@ -42,4 +42,5 @@ Run `npm run fetch-chainlist` and `npm run generate` after changing `entities/`,
 - Prefer small PRs with focused attribution or tooling changes.
 - The protected `main` branch requires a PR, the `validate` CI check, and one approving review (platform-enforced).
 - The `at/refresh-chainlist-snapshot` automation PR is opened by the Chainlist refresh GitHub App, approved by `github-actions[bot]`, and auto-merges once `validate` passes; attribution and tooling PRs get human review before merge.
+- The `at/npm-audit-fix` automation PR is opened daily by the same GitHub App when `npm audit fix` changes the lockfile. It is not auto-approved: review and merge it by hand. Merge it before other PRs when `npm audit` is failing CI, since the audit step fails every PR until the advisories are cleared on `main`.
 - Do not bypass branch protection for ordinary changes.
