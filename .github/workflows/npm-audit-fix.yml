@@ -1,0 +1,80 @@
+name: npm Audit Fix
+
+# CI fails every PR (and main) on any moderate or higher npm advisory, and
+# Dependabot fixes advisories one package per PR, so each of those PRs still
+# fails on the others. This job runs `npm audit fix` across the whole
+# lockfile and opens a single PR that clears every fixable advisory at once.
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit-fix:
+    name: npm audit fix
+    runs-on: homelab-2cpu-3ram
+    timeout-minutes: 20
+    steps:
+      - name: Install libatomic for Node
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y --no-install-recommends libatomic1
+      - name: Generate app token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ vars.CHAINLIST_APP_ID }}
+          private-key: ${{ secrets.CHAINLIST_APP_PRIVATE_KEY }}
+
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # npm audit exits non-zero whenever advisories remain, including ones
+      # with no non-breaking fix, so its status is recorded rather than
+      # failing the job. CI on the resulting PR enforces the real threshold.
+      - name: Apply audit fixes
+        id: audit
+        run: |
+          set -uo pipefail
+          npm audit fix || true
+          npm run format
+          {
+            echo "remaining<<AUDIT_EOF"
+            npm audit --audit-level=moderate 2>&1 | tail -n 40
+            echo "AUDIT_EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      # Opening the PR with the app token (not GITHUB_TOKEN) makes GitHub
+      # trigger the normal pull_request CI run. Unlike the Chainlist refresh,
+      # this PR is not auto-approved: dependency changes get human review.
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          add-paths: |
+            package.json
+            package-lock.json
+          branch: at/npm-audit-fix
+          commit-message: "fix(deps): apply npm audit fixes"
+          delete-branch: true
+          title: "fix(deps): apply npm audit fixes"
+          body: |
+            Runs `npm audit fix` across the lockfile so every advisory with a non-breaking fix is cleared in one PR.
+
+            `npm audit --audit-level=moderate` after the fix:
+
+            ```
+            ${{ steps.audit.outputs.remaining }}
+            ```
+
+            Anything still listed above needs a breaking upgrade or has no upstream fix yet, and must be handled by hand.
