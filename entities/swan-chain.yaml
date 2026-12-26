@@ -1,0 +1,41 @@
+schema_version: 1
+id: swan-chain
+name: Swan Chain
+category: rollup
+status: active
+description: "OP Stack rollup settling on Ethereum."
+website: "https://swanchain.io"
+chain_refs:
+  - caip2: eip155-254
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-254
+addresses:
+  - submission_chain: eip155-1
+    address: "0xde794bEc196832474f2F218135bFd0f7cA7fb038"
+    role: batcher
+    label: "Swan Chain batch submitter"
+    status: active
+    confidence: confirmed
+    valid_from:
+      block: 20116171
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/extra/addresses/addresses.json"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/swanchain/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/swan/discovered.json"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0xde794bec196832474f2f218135bfd0f7ca7fb038"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x85ef5c6249f5cf0e793598ea4a211c39b1cb69ae3996c79263f036fc830bfb92"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x7f919215428321f1f840ee356bdf2cab5342de71a087ac7d56f8e144277cdc50"

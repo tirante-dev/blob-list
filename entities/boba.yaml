@@ -1,0 +1,64 @@
+schema_version: 1
+id: boba
+name: Boba Network
+category: rollup
+status: active
+description: "OP Stack rollup settling on Ethereum."
+website: "https://boba.network"
+chain_refs:
+  - caip2: eip155-288
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+addresses:
+  - submission_chain: eip155-1
+    address: "0xe1B64045351B0B6e9821F19b39f81bc4711D2230"
+    role: batcher
+    label: "Boba Network batch submitter"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 19671339
+    valid_to:
+      block: 22790097
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/boba/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/bobanetwork/bobanetwork.ts"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0xe1b64045351b0b6e9821f19b39f81bc4711d2230"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x74fc6bd1a3b151264b1c0d3a754e6f77256600cad180ef548db64c38ab0b6ece"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x5b71a731951f5b77c9627bcce54f942a8f39aad69e5129e3d92ddd34cb5acf8e"
+  - submission_chain: eip155-1
+    address: "0xA4eD58737Fc5C4861C33410c29ECb1E2AF29d960"
+    role: batcher
+    label: "Boba Network batch submitter"
+    status: active
+    confidence: confirmed
+    valid_from:
+      block: 22790193
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/extra/addresses/addresses.json"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/boba/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/bobanetwork/bobanetwork.ts"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0xa4ed58737fc5c4861c33410c29ecb1e2af29d960"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xb8ee901c06e07e1e644de341035ab85303539bb0b97c5f2e4403ad195dca2b6d"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xaa5bef11d651c295b1014954ebb1ceca6f01a3fc9188d03b015e7a8193b6fd6b"

@@ -1,0 +1,40 @@
+schema_version: 1
+id: optopia
+name: Optopia
+category: rollup
+status: inactive
+description: "OP Stack rollup settling on Ethereum."
+website: "https://optopia.ai"
+chain_refs:
+  - caip2: eip155-62050
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-62050
+addresses:
+  - submission_chain: eip155-1
+    address: "0x3D0Bf26E60a689a7Da5EA3ddAD7371F27f7671a5"
+    role: batcher
+    label: "Optopia batch submitter"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 19839017
+    valid_to:
+      block: 24023204
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/optopia/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/optopia/discovered.json"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x3d0bf26e60a689a7da5ea3ddad7371f27f7671a5"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x14e5abb4220c342922b75b07f35ad0b5de5e7691008f76e2605d70a5170b8d11"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xa1321a700e59854bab05c028e57497a95963c3ff210a98d46c32d320f0aa895e"

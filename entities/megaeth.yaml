@@ -1,0 +1,37 @@
+schema_version: 1
+id: megaeth
+name: MegaETH
+category: rollup
+status: active
+description: "High-throughput Ethereum L2. Batch data goes to EigenDA; its Ethereum blobs carry Kailua state proposals."
+website: "https://megaeth.com"
+chain_refs:
+  - caip2: eip155-4326
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-4326
+addresses:
+  - submission_chain: eip155-1
+    address: "0x6644D495D22b0d25e904098d61520C95bEFc8EC5"
+    role: proposer
+    label: "MegaETH Kailua proposer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 23888698
+    valid_to: null
+    evidence:
+      - type: analysis
+        url: "https://etherscan.io/address/0x01853F268B170d4A15D0c3AE905757B5EC8375F3"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/megaeth/megaeth.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0x6644d495d22b0d25e904098d61520c95befc8ec5"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xdda18238793e08f7ad41c27cbc2d1168efac869fb6a0d2715596111e921d55dc"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xe61fb30295d4a34bd67df11e23bbfd58b65cc94bcc89d59985a582974fb872a3"

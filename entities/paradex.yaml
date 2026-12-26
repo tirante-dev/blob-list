@@ -24,11 +24,12 @@ addresses:
     address: "0xC70ae19B5FeAA5c19f576e621d2bad9771864fe2"
     role: operator
     label: "Paradex blob submitter"
-    status: active
+    status: inactive
     confidence: probable
     valid_from:
       block: 19434013
-    valid_to: null
+    valid_to:
+      block: 25530184
     evidence:
       - type: dashboard
         url: "https://blobscan.com/tx/0x5f4aa8ad0668797d5ecf2034a050a227dde6a851f90e8acda6cdc72ef756a98f"
@@ -37,3 +38,30 @@ addresses:
       - type: transaction
         submission_chain: eip155-1
         tx_hash: "0x5f4aa8ad0668797d5ecf2034a050a227dde6a851f90e8acda6cdc72ef756a98f"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x2bd912be8924ef6e6779e24db24f85ad0cabfed612ffbc214d528583b2c22904"
+  - submission_chain: eip155-1
+    address: "0x09d1ad25B369A0C48Bdf4CaAb85aFd08a3f07044"
+    role: operator
+    label: "Paradex blob submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 25531490
+    valid_to: null
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xF338cad020D506e8e3d9B4854986E0EcE6C23640"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/paradex/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/paradex/paradex.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0x09d1ad25b369a0c48bdf4caab85afd08a3f07044"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x4ccb11138f2e26a173280e2c4df1ffbc8fba6488101535d4e8da6b8b36693cda"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x78339ae332173d87221ab0506d617655a7998761bbaab45447bcb1f1fc9b2123"
