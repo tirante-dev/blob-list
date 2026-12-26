@@ -28,11 +28,12 @@ addresses:
     address: "0x2F60A5184c63ca94f82a27100643DbAbe4F3f7Fd"
     role: batcher
     label: "Unichain batcher"
-    status: active
+    status: inactive
     confidence: confirmed
     valid_from:
       block: 21096458
-    valid_to: null
+    valid_to:
+      block: 26299478
     evidence:
       - type: repository
         url: "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/configs/mainnet/unichain.toml"
@@ -41,3 +42,32 @@ addresses:
       - type: transaction
         submission_chain: eip155-1
         tx_hash: "0xb3f3906f5b4374e50483061212f02b10c767ba667e188a412bfdc32753b6d2c6"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x694ce5f3ee7d2447fca270601b3c8cf1023f0c3eef2b8553e5a97fdaabdcd242"
+  - submission_chain: eip155-1
+    address: "0x9Ef649E8746cC47A17708a5e86B2d66c7F6C00d1"
+    role: batcher
+    label: "Unichain batcher"
+    status: active
+    confidence: confirmed
+    valid_from:
+      block: 26299583
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/extra/addresses/addresses.json"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xc407398d063f942feBbcC6F80a156b47F3f1BDA6"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/unichain/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/unichain/discovered.json"
+      - type: analysis
+        url: "https://etherscan.io/address/0x9ef649e8746cc47a17708a5e86b2d66c7f6c00d1"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x57f692a6bfb2657ce292b903d1807df89da8151094988aae9ba628bb91589571"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xc22e793c79a2747a3a4b7207f618a54e981c04fa9d0952e05c9ccbd19de27244"

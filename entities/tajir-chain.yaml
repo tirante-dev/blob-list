@@ -1,0 +1,35 @@
+schema_version: 1
+id: tajir-chain
+name: Tajir Chain
+category: rollup
+status: active
+description: "OP Stack rollup settling on Ethereum."
+website: "https://tajirchain.com"
+chain_refs:
+  - caip2: eip155-3377
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-3377
+addresses:
+  - submission_chain: eip155-1
+    address: "0xEc7cd2030E0510763b2C2c87fC7e7ccC2F8c7463"
+    role: batcher
+    label: "Tajir Chain batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 25780874
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/ethereum/ethereum.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0xec7cd2030e0510763b2c2c87fc7e7ccc2f8c7463"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x7d78628031ca7973fda3bbb78f1153d273f9a244d2ca5af3ac664cb16a612c28"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xbbcfd15ad8be8f7d7d230d8029ac9f5f6291452468d540ed0d129452e8f173e4"

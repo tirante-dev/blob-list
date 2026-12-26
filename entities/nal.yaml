@@ -1,0 +1,36 @@
+schema_version: 1
+id: nal
+name: Nal
+category: rollup
+status: inactive
+description: "OP Stack rollup settling on Ethereum."
+website: "https://www.nal.network"
+chain_refs:
+  - caip2: eip155-328527
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-328527
+addresses:
+  - submission_chain: eip155-1
+    address: "0xB1b676357de100c5bd846299CF6C85436803e839"
+    role: batcher
+    label: "Nal batch submitter"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 20180309
+    valid_to:
+      block: 21978103
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/nal/definition.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0xb1b676357de100c5bd846299cf6c85436803e839"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xd911cade69ccb02c159fd714f44290975ef01a4c97b3dec6d94669b1749c20a6"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x863c359f0f6a5c4e6882dc3308dd09a4c2ee79dade1d4ca1468350406b71f715"

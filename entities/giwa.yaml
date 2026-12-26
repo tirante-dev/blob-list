@@ -1,0 +1,36 @@
+schema_version: 1
+id: giwa
+name: GIWA
+category: rollup
+status: active
+description: "OP Stack rollup registered to chain ID 9134. The mainnet has not been publicly launched, so the attribution rests on the chain ID in its Ethereum SystemConfig."
+website: "https://giwa.io"
+chain_refs:
+  - caip2: eip155-9134
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+addresses:
+  - submission_chain: eip155-1
+    address: "0x72bb4597b91CFBEE430D7033De6610861a421B67"
+    role: batcher
+    label: "GIWA batch submitter"
+    status: inactive
+    confidence: inferred
+    valid_from:
+      block: 26632371
+    valid_to:
+      block: 26672537
+    evidence:
+      - type: analysis
+        url: "https://etherscan.io/address/0x0113972591a0fd3fccd943a7280725e47604afe2"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/ethereum/ethereum.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0x72bb4597b91cfbee430d7033de6610861a421b67"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xf9adfc9e40c657c62c9b000ca680bbaf28b7f559d78ead1afa582934b4dd5017"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x6676a348ff343a3a78050e3eb7360f431611de4155fce7031948532ac4c6acfa"

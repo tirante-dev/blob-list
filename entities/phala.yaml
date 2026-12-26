@@ -1,0 +1,37 @@
+schema_version: 1
+id: phala
+name: Phala Network
+category: rollup
+status: active
+description: "OP Stack rollup settling on Ethereum."
+website: "https://phala.network"
+chain_refs:
+  - caip2: eip155-2035
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+addresses:
+  - submission_chain: eip155-1
+    address: "0x9Fb23129982c993743Eb9bB156af8CC8Fa2aC761"
+    role: batcher
+    label: "Phala Network batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 21418049
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/phala/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/phala/discovered.json"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x9fb23129982c993743eb9bb156af8cc8fa2ac761"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x0419ac34ee149a1841cca0a1c76b3a733a9a843dcb5f3a35f349c79f10e273a4"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x8e1879282684bb82f2394692cf229dafe6e37f981ece1ebfe4773b69848f167c"

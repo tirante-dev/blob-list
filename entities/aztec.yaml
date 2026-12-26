@@ -84,3 +84,226 @@ addresses:
       - type: transaction
         submission_chain: eip155-1
         tx_hash: "0x76a1b86ff07748cf740fd15f63b33ca01632c8ab9043111604223cb1988843a6"
+  - submission_chain: eip155-1
+    address: "0xCb5B09C4B1F464D407eDd96614612e45859008FB"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 23831595
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0xcb5b09c4b1f464d407edd96614612e45859008fb"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x4d270ca0c5599a5a1384cc016f5a48c5c1b2588aebde487d3586cb5b601e245c"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x48b869a88a914df2c7dac564b1e7d9cfca7e132ccba4073c2538b709f4161ad3"
+  - submission_chain: eip155-1
+    address: "0xC76A3ED79c5096E9DC778145488f2624384E37E2"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 23831963
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0xc76a3ed79c5096e9dc778145488f2624384e37e2"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xe460309c72bddfa6e6a4a83d057267fc3f454ac740b848fbe74f9dbaed8a9fba"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x8127218909361c1a6ab0a4739fa0adfb69ea2e2d6e4289804d494e7b18196508"
+  - submission_chain: eip155-1
+    address: "0xAD200c23381696a0f86Ed526533E512E902aC6Fc"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 23833930
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0xad200c23381696a0f86ed526533e512e902ac6fc"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x347556f9e00acf873446c7cd737bcf1f7baf8e43e0c457d362442b573d8cdb79"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xd5675b3bdaf4d2eeeba3b48fb67e7d9061544696200cf9e72d4f1f06bed74a08"
+  - submission_chain: eip155-1
+    address: "0xb335E34E8B488718B70cDea29c4f8C2ea5c14bb4"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 23955723
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0xb335e34e8b488718b70cdea29c4f8c2ea5c14bb4"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x2a374fca9c56562ca183ed6f93a39367b2dce655132e927dc10c1f27705bf313"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xfb7173812d062010e3eadabebfaecf93ca725e6b3fccdf3d221c42ca6d0cc327"
+  - submission_chain: eip155-1
+    address: "0xEB41dD5963F4FBc8344Fece272a6660999f54e26"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 24078731
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0xeb41dd5963f4fbc8344fece272a6660999f54e26"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x5cfd98c54fb0d9140b7792e781bf523ce93696123ea8ef25094eaca2f42735a9"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x758914c589a52ac25365a58e6d35ae32e529984073e19ea163c12bd8d6f9086b"
+  - submission_chain: eip155-1
+    address: "0x1F0d98760aE903AF089c847550D0C28183F4b178"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 24122615
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0x1f0d98760ae903af089c847550d0c28183f4b178"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x2cd86fae32f6baa7b9793caaebbc7254addf3852b4a47d76f830b04727e8be89"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x350be51971f51096594efd162ae2657f757307ffe6652e97a7205fdfe03c310e"
+  - submission_chain: eip155-1
+    address: "0x1702A028576B122358888DD10608441293d18392"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 24160635
+    valid_to:
+      block: 26568723
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0x1702a028576b122358888dd10608441293d18392"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x1a066f937cddb2fd1b1061b628de3c56067f8100fd073eacee694d2cd4f0c664"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xf8f57b9ab99938c9f37c2558c57a655468b5134f44bdc88b0be201436a6369a4"
+  - submission_chain: eip155-1
+    address: "0x85Ec1416f7033A5d563D9a7eAC7832BD4539515b"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 24370279
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs/networks.md"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xE37A2663Cc9c119BA41572C40fAb0bbb23a5402f"
+      - type: analysis
+        url: "https://etherscan.io/address/0x85ec1416f7033a5d563d9a7eac7832bd4539515b"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xcd046297097a5da664173c21c5500ccb8973ec62c12e2424d5ecf8b3460187e7"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x060d4e5c4b97661007fa8cf8c40dfa9c697f6bba6d00edfc4d7acaf670b3d905"
+  - submission_chain: eip155-1
+    address: "0x35d2d55f0b153fD75e0296694Ac39EE5E41797aa"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 26253937
+    valid_to:
+      block: 26538941
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs-operate/operators/prover/claiming-rewards.mdx"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x91fF8bbD8Ebb07893010D50A48A1609e5EBd8E34"
+      - type: analysis
+        url: "https://etherscan.io/address/0x35d2d55f0b153fd75e0296694ac39ee5e41797aa"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x30bc3a12483f7330f6a6728025e3365aed2c848d8e04df9628b6ad8f0fdbeff8"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x0a198f85e11b0474ebf93e575a539741083f939af37339a0012aa23c9f24fd51"
+  - submission_chain: eip155-1
+    address: "0xD39B58B50249B761E73f732da61BB380253381cc"
+    role: sequencer
+    label: "Aztec sequencer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 26232986
+    valid_to:
+      block: 26539019
+    evidence:
+      - type: repository
+        url: "https://github.com/AztecProtocol/aztec-packages/blob/next/docs/docs-operate/operators/prover/claiming-rewards.mdx"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x91fF8bbD8Ebb07893010D50A48A1609e5EBd8E34"
+      - type: analysis
+        url: "https://etherscan.io/address/0xd39b58b50249b761e73f732da61bb380253381cc"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x5cd439cf8800fda5e405bdab9c5a163d23f7082deecd7b2fb9ea2236df73c24c"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x5a7af1f940415988c35b85e09d5abff982ae5c50e7a7ca03869e461874bf101b"

@@ -1,0 +1,40 @@
+schema_version: 1
+id: swellchain
+name: Swellchain
+category: rollup
+status: inactive
+description: "OP Stack rollup settling on Ethereum."
+website: "https://swellnetwork.io"
+chain_refs:
+  - caip2: eip155-1923
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-1923
+addresses:
+  - submission_chain: eip155-1
+    address: "0xeb18EA5dEDeE42e7af378991DFEb719D21c17b4C"
+    role: batcher
+    label: "Swellchain batch submitter"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 22204369
+    valid_to:
+      block: 25247844
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/swellchain/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/swell/swell.ts"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0xeb18ea5dedee42e7af378991dfeb719d21c17b4c"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x1070d41c635e2adcd523521b54e60d244f863dc8e9cac25247ea2e49783449b7"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x8c222dba75b4bf356bffad8cd8626cdc2871600cb2b580170e97c0e427aa96d9"

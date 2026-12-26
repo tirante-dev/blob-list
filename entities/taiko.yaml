@@ -188,3 +188,118 @@ addresses:
       - type: transaction
         submission_chain: eip155-1
         tx_hash: "0xca1ec686daa377e99899726de59aaf7eaa8408ed831cbf82fc3f4b846f2f32b9"
+  - submission_chain: eip155-1
+    address: "0x66CC9a0EB519E9E1dE68F6cF0aa1AA1EFE3723d5"
+    role: proposer
+    label: "Taiko blob proposer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 20114326
+    valid_to:
+      block: 22429958
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x06a9Ab27c7e2255df1815E6CC0168d7755Feb19a"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x66cc9a0eb519e9e1de68f6cf0aa1aa1efe3723d5"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x642e3ee56a97a3f4e352b19ae49b415f35d263cec85a706022bb3ab0198c07d3"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x270b72d0c029700f57bc7c2155bdbc8763e44896f95f905ec902e1cfa3d2428b"
+  - submission_chain: eip155-1
+    address: "0x79fB4ebDD543d0927b809b1E8F552F1Bf74DeC65"
+    role: proposer
+    label: "Taiko blob proposer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 20072929
+    valid_to:
+      block: 22093308
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x06a9Ab27c7e2255df1815E6CC0168d7755Feb19a"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x79fb4ebdd543d0927b809b1e8f552f1bf74dec65"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xb176f7b7be2f6e947a5843e907f30063d06254476b0811738ad54bd271d0980b"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x7e368a524965f5a30c4004f7ec89e410df7b3072974fe56d10b5d051267404a6"
+  - submission_chain: eip155-1
+    address: "0x9a5Cc6E3A3325CDc19fC76926CC9666c80139C09"
+    role: proposer
+    label: "Taiko blob proposer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 21178731
+    valid_to:
+      block: 22090346
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x06a9Ab27c7e2255df1815E6CC0168d7755Feb19a"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x9a5cc6e3a3325cdc19fc76926cc9666c80139c09"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xd28f969a8743b800fc1c8e4eab879597c35c31a7f0858be6ea5cecc25af1a73c"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xcbc1393d76587a6f58be754148abf4092cf20139ad2b76c059ed286e18bb557d"
+  - submission_chain: eip155-1
+    address: "0x32f2713b062134E69F5006EB070BC41D9765F5C8"
+    role: proposer
+    label: "Taiko blob proposer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 21554563
+    valid_to:
+      block: 22223768
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x06a9Ab27c7e2255df1815E6CC0168d7755Feb19a"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x32f2713b062134e69f5006eb070bc41d9765f5c8"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x7d68cc73d64ca85f9dfac430d4a0f21c172037be42b1a5a545812eee0c13a85a"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xba2eface75f6eb732e5d114516d904ae2d8d74bfb756257e29ba9995819d5295"
+  - submission_chain: eip155-1
+    address: "0x9084ee7F65d32763aC436e4FC971E7D2Cc52e672"
+    role: proposer
+    label: "Taiko blob proposer"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 20758057
+    valid_to:
+      block: 21221610
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x06a9Ab27c7e2255df1815E6CC0168d7755Feb19a"
+      - type: analysis
+        url: "https://etherscan.io/address/0xecec5421a81dec20e32494d0b47a8509dd7e90cf"
+      - type: analysis
+        url: "https://etherscan.io/address/0x9084ee7f65d32763ac436e4fc971e7d2cc52e672"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xd11eaff7786d4eb01fefaa56df5850017bbdd6810b7623bb4b5864a85cc12612"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x0e79f7e8b8bb5463e43b9509aaa5f0f419d48b5bc81358c3679ecfded79e2ab5"

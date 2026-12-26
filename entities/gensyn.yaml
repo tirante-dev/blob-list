@@ -1,0 +1,54 @@
+schema_version: 1
+id: gensyn
+name: Gensyn
+category: rollup
+status: active
+description: "OP Stack rollup settling on Ethereum."
+website: "https://gensyn.network"
+chain_refs:
+  - caip2: eip155-685689
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-685689
+addresses:
+  - submission_chain: eip155-1
+    address: "0xc4F94828b1F1c43a35783975B1c0c8703c834b15"
+    role: batcher
+    label: "Gensyn batch submitter"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 23433987
+    valid_to:
+      block: 26478233
+    evidence:
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/ethereum/ethereum.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0xc4f94828b1f1c43a35783975b1c0c8703c834b15"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x2e03c7f2ad55eac35960497d7cb1966172ec0e8556d273af2a9e4844f9f1fdc2"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x938d4e8d68e7afb0fe67bccd66b3e56debd867fae53c6e380a15f018aa760937"
+  - submission_chain: eip155-1
+    address: "0x4863b0b7CC8C3B813b86e1c0e6021D98008a4dC2"
+    role: batcher
+    label: "Gensyn batch submitter"
+    status: active
+    confidence: inferred
+    valid_from:
+      block: 26478415
+    valid_to: null
+    evidence:
+      - type: analysis
+        url: "https://etherscan.io/address/0x4863b0b7cc8c3b813b86e1c0e6021d98008a4dc2"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x8801da820248e0daf0755e036f045193d618e476f30b8bce70937738e5964fc4"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xb0cd9bc9905abddc7ccd298b6a3ca3e1b995b477af18180d35998f5effcd4064"

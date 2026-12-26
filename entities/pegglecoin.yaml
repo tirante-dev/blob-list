@@ -16,7 +16,7 @@ addresses:
     role: batcher
     label: "Pegglecoin batch submitter"
     status: active
-    confidence: probable
+    confidence: disputed
     valid_from:
       block: 23445405
     valid_to: null
@@ -28,3 +28,31 @@ addresses:
       - type: transaction
         submission_chain: eip155-1
         tx_hash: "0x6d15f396b9caac64ebbe7ce0a89c013baf6db27ed199e3e26507d29c61f7bb3f"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/ethereum/ethereum.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0x263cbd3d8dd527b0d19853b03f924f22eb505ab9"
+  - submission_chain: eip155-1
+    address: "0x705623D3985cF88e5a69Fc99Ca7D089063449902"
+    role: batcher
+    label: "Pegglecoin batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 21937906
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/pegglecoin/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/ethereum/ethereum.ts"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x705623d3985cf88e5a69fc99ca7d089063449902"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xc698c9aaeb4df50877480397f9c442b4669b6d952f870e29d34bde5a7d1dd1f5"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x1e1b559300cbee1c1e60e52e422f01f7ef792d89ad766eb6a336fb3d4d194a83"

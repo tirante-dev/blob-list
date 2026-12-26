@@ -1,0 +1,88 @@
+schema_version: 1
+id: morph
+name: Morph
+category: rollup
+status: active
+description: "Optimistic zkEVM rollup settling on Ethereum. Batches are committed by a whitelisted submitter set."
+website: "https://morph.network"
+chain_refs:
+  - caip2: eip155-2818
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+addresses:
+  - submission_chain: eip155-1
+    address: "0x6aB0E960911b50f6d14f249782ac12EC3E7584A0"
+    role: batcher
+    label: "Morph batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 21012120
+    valid_to: null
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x759894Ced0e6af42c26668076Ffa84d02E3CeF60"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/morph/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/morph/morph.ts"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x6ab0e960911b50f6d14f249782ac12ec3e7584a0"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x892c37a2b8ffd6090c77d096bd333bffeaf4036583fb1230417c9978e2b6cd35"
+  - submission_chain: eip155-1
+    address: "0xBBA36CdF020788f0D08D5688c0Bee3fb30ce1C80"
+    role: batcher
+    label: "Morph batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 21012618
+    valid_to: null
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x759894Ced0e6af42c26668076Ffa84d02E3CeF60"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/morph/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/morph/morph.ts"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0xbba36cdf020788f0d08d5688c0bee3fb30ce1c80"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xa31d046caf0fd773f20b338d7c66a2b070b1a9efcfbe938fb3f460ce1d1ee268"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x7e1f4fbbd8ac8d9ba0ad6fca587465a31c441e1e32533646e5e69c400982f467"
+  - submission_chain: eip155-1
+    address: "0x34E387B37d3ADEAa6D5B92cE30dE3af3DCa39796"
+    role: batcher
+    label: "Morph batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 21013218
+    valid_to: null
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x759894Ced0e6af42c26668076Ffa84d02E3CeF60"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/morph/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/morph/morph.ts"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x34e387b37d3adeaa6d5b92ce30de3af3dca39796"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x9079786bc86a7234a01d550f8a1449c93c73bd3724e373257ebebdf989d93f25"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xe56780958c514ffa60fdbd42ad59d84b633789b8beb107472ac49a9c01346af0"

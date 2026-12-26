@@ -39,3 +39,23 @@ addresses:
       - type: transaction
         submission_chain: eip155-1
         tx_hash: "0x829b6505c53658ed1923811105ec27724acd5bf673f54fcde03c294b30479222"
+  - submission_chain: eip155-1
+    address: "0x7360f62205709a1501e7a04513f61EdA0BD13987"
+    role: batcher
+    label: "Base shadow-mode batcher (non-canonical copy)"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 26337306
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/ethereum/ethereum.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0x7360f62205709a1501e7a04513f61eda0bd13987"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x98279e290711b34b3da83785693512adb16abf314f828835f62735b63d3304a9"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xcd656d162d84f3008fc1b9da4258462e2192facb67a7939332dbab31dab7a247"

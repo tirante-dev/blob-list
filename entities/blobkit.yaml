@@ -1,0 +1,36 @@
+schema_version: 1
+id: blobkit
+name: BlobKit
+category: infra
+status: active
+description: "Blob storage service by the Ethereum Community Foundation. Proxy servers authorized by its escrow contract post blobs for users."
+website: "https://github.com/ETHCF/blobkit"
+chain_refs:
+  - caip2: eip155-1
+    relationship: related_chain
+addresses:
+  - submission_chain: eip155-1
+    address: "0x2eDecb91091324e0138EBBBaEd48ce1B2A050428"
+    role: relayer
+    label: "BlobKit proxy"
+    status: inactive
+    confidence: confirmed
+    valid_from:
+      block: 23134693
+    valid_to:
+      block: 24343250
+    evidence:
+      - type: repository
+        url: "https://github.com/ETHCF/blobkit"
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x2e8e414bc5c6B0b8339853CEDf965B4A28FB4838"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/ethereum/ethereum.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0x2edecb91091324e0138ebbbaed48ce1b2a050428"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xe1a17e12dffcb5920e1fd5858e1c4a83ea2abd284939034632ebe8f38b6cb6d5"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x86ab58fa78f635261faaa775a7d21b417f45e642820bfcf5f063144b89451958"

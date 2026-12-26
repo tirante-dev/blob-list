@@ -1,0 +1,37 @@
+schema_version: 1
+id: jovay
+name: Jovay
+category: rollup
+status: active
+description: "Ethereum rollup that posts batches as blobs."
+website: "https://jovay.io"
+chain_refs:
+  - caip2: eip155-5734951
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-5734951
+addresses:
+  - submission_chain: eip155-1
+    address: "0xAe13Ce4Cd416cb4598865aa5aC8d13532bd3Cd99"
+    role: batcher
+    label: "Jovay batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 23405139
+    valid_to: null
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xe0a28B8918a62edB825055221a1dF12c7C81Bac1"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/jovay/discovered.json"
+      - type: analysis
+        url: "https://etherscan.io/address/0xae13ce4cd416cb4598865aa5ac8d13532bd3cd99"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xfd35fdf59a3b2ee23a8f7387ca065cd77f00fc0c0acdec4e16ebfd6dd2359554"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xcfc4574663235c13f201fb4a6c71b33b4dd9b64fc0db91bda000845494d593f2"

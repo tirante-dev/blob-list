@@ -45,3 +45,25 @@ addresses:
       - type: transaction
         submission_chain: eip155-1
         tx_hash: "0x0b56063f0dccda137ba5897b0933c93f67a1c27b52aa92091c34b695fe07c0a9"
+  - submission_chain: eip155-1
+    address: "0xa90c7CDB553332948E2943431436117eCFb1e781"
+    role: batcher
+    label: "zkSync Era batcher"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 25301379
+    valid_to: null
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0xdC26B08F0335b68721F64001C38b05D0BC9B539d"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/zksync2/zksync2.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0xa90c7cdb553332948e2943431436117ecfb1e781"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x14c3f7791b3b7bd1d0cf71d0e0316f03f0e9c6839cce77f457aa06d4658393e2"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xdd4f2487fbf806fa033a866cb1c8876cfe8b51bec0dc2be7badb3ff89a6f5b61"

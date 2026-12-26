@@ -1,0 +1,37 @@
+schema_version: 1
+id: fluent
+name: Fluent
+category: rollup
+status: active
+description: "Rollup with blended EVM and Wasm execution settling on Ethereum."
+website: "https://fluent.xyz"
+chain_refs:
+  - caip2: eip155-25363
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-25363
+addresses:
+  - submission_chain: eip155-1
+    address: "0xFd58Bc438d910088C413b889Eaa0aded5C0d1c26"
+    role: batcher
+    label: "Fluent batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 24913710
+    valid_to: null
+    evidence:
+      - type: verified_contract
+        url: "https://etherscan.io/address/0x1cF53Fd9CD0b713be29F2b41cA17A943f138727f"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/fluent/config.jsonc"
+      - type: analysis
+        url: "https://etherscan.io/address/0xfd58bc438d910088c413b889eaa0aded5c0d1c26"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x3387bff608f0a5c1973f3cf10985412be3a7d8002751b98548cf39028910082c"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x1c93dc12a735e75de68465ed4b4839bc77b519d7259b2472b5faf2d8daff65ac"
