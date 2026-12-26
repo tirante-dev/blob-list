@@ -15,7 +15,7 @@ permissions:
 jobs:
   audit-fix:
     name: npm audit fix
-    runs-on: homelab-2cpu-3ram
+    runs-on: homelab-public-2cpu-3ram
     timeout-minutes: 20
     steps:
       - name: Install libatomic for Node
