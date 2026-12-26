@@ -1,0 +1,37 @@
+schema_version: 1
+id: whitechain
+name: Whitechain
+category: rollup
+status: active
+description: "OP Stack rollup built by WhiteBIT settling on Ethereum."
+website: "https://whitechain.io"
+chain_refs:
+  - caip2: eip155-1875
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-1875
+addresses:
+  - submission_chain: eip155-1
+    address: "0x681FCc4272c14f70203Ea655B1EAF9A20557a473"
+    role: batcher
+    label: "Whitechain batch submitter"
+    status: active
+    confidence: confirmed
+    valid_from:
+      block: 26274467
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/extra/addresses/addresses.json"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/whitechain/whitechain.ts"
+      - type: analysis
+        url: "https://etherscan.io/address/0x681fcc4272c14f70203ea655b1eaf9a20557a473"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xa4081969706e6699b5ded16df11601fd48aca6deab0753f816488eda2e2dcda9"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xff1a49a41a0e125df47aa93652f155386fbc604803491422a9e9e86823c07722"

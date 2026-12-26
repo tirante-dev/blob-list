@@ -1,0 +1,41 @@
+schema_version: 1
+id: hashkey-chain
+name: HashKey Chain
+category: rollup
+status: active
+description: "OP Stack rollup settling on Ethereum."
+website: "https://hsk.xyz"
+chain_refs:
+  - caip2: eip155-177
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-177
+addresses:
+  - submission_chain: eip155-1
+    address: "0x5e70713222FaF60c9e9fB69240D06ae6D688563A"
+    role: batcher
+    label: "HashKey Chain batch submitter"
+    status: active
+    confidence: confirmed
+    valid_from:
+      block: 24582265
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/ethereum-optimism/superchain-registry/blob/main/superchain/extra/addresses/addresses.json"
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/hashkey/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/hashkey/discovered.json"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x5e70713222faf60c9e9fb69240d06ae6d688563a"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x3cc037967292a4775a33a32bc1da4cb686a890ed8978bcd49bc76a4b97ad5ce4"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x5163dafa776b7fdf01a953b40d8059b0e692b9f211f0f899c9fb7131be09c5f2"

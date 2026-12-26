@@ -1,0 +1,40 @@
+schema_version: 1
+id: superseed
+name: Superseed
+category: rollup
+status: inactive
+description: "OP Stack rollup settling on Ethereum."
+website: "https://www.superseed.xyz"
+chain_refs:
+  - caip2: eip155-5330
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-5330
+addresses:
+  - submission_chain: eip155-1
+    address: "0xa9B074B27DE97f492F8F07fD7C213400E4ca5391"
+    role: batcher
+    label: "Superseed batch submitter"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 20737555
+    valid_to:
+      block: 26248159
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/superseed/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/superseed/discovered.json"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0xa9b074b27de97f492f8f07fd7c213400e4ca5391"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x2c4c85e93c468a65dd82e644a7af65c9912890b2b1b9688b93d73d76abdf39a7"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x295e15ede9b60f1903f42f1840ba13eed72bec9aebc8341f7e805738c0f09870"

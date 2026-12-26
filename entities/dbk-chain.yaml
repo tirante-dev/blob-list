@@ -1,0 +1,39 @@
+schema_version: 1
+id: dbk-chain
+name: DBK Chain
+category: rollup
+status: active
+description: "OP Stack rollup settling on Ethereum."
+website: "https://dbkchain.io"
+chain_refs:
+  - caip2: eip155-20240603
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-20240603
+addresses:
+  - submission_chain: eip155-1
+    address: "0x7aB7da0C3117D7Dfe0ABfAA8d8D33883f8477C74"
+    role: batcher
+    label: "DBK Chain batch submitter"
+    status: active
+    confidence: probable
+    valid_from:
+      block: 20016927
+    valid_to: null
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/debankchain/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/dbk/discovered.json"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x7ab7da0c3117d7dfe0abfaa8d8d33883f8477c74"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x5206806df7d2124910f2c44f38bb34b6ab99b9dfbea94c6ae6a793f1600e3363"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xf268dcd3c34bbda2d46c93731f25697278e7e291a744cbb4a2ccb55588bfdb46"

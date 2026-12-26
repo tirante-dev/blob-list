@@ -1,0 +1,40 @@
+schema_version: 1
+id: polynomial
+name: Polynomial
+category: rollup
+status: inactive
+description: "OP Stack rollup for the Polynomial derivatives exchange settling on Ethereum."
+website: "https://polynomial.fi"
+chain_refs:
+  - caip2: eip155-8008
+    relationship: canonical_chain
+  - caip2: eip155-1
+    relationship: settlement_chain
+icon:
+  chain_ref: eip155-8008
+addresses:
+  - submission_chain: eip155-1
+    address: "0x67a44CE38627F46F20b1293960559eD85Dd194F1"
+    role: batcher
+    label: "Polynomial batch submitter"
+    status: inactive
+    confidence: probable
+    valid_from:
+      block: 20063631
+    valid_to:
+      block: 24927479
+    evidence:
+      - type: repository
+        url: "https://github.com/Blobscan/blobscan/blob/main/packages/rollups/src/rollups/polynomial/definition.ts"
+      - type: repository
+        url: "https://github.com/l2beat/l2beat/blob/main/packages/config/src/projects/polynomial/discovered.json"
+      - type: repository
+        url: "https://github.com/AvarchLLC/blob_lens/blob/main/apps/api_v1/src/rollup_registry.rs"
+      - type: analysis
+        url: "https://etherscan.io/address/0x67a44ce38627f46f20b1293960559ed85dd194f1"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0x445910d0d56fedd92f73c6e9b9a63404e423fd9c43c279ade18953f157d5a299"
+      - type: transaction
+        submission_chain: eip155-1
+        tx_hash: "0xde2ee14d39c6298bc8c69099813a7c00548bcb05ea0d9c0e9d5e61293664e497"
