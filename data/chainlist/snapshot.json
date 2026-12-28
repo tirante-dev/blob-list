@@ -368,6 +368,35 @@
       "rpc": ["https://rpc.metall2.com"],
       "shortName": "metall2"
     },
+    "eip155-177": {
+      "chain": "HSKChain",
+      "chainId": 177,
+      "explorers": [
+        {
+          "icon": "blockscout",
+          "name": "blockscout",
+          "standard": "EIP3091",
+          "url": "https://hsk.blockscout.com"
+        }
+      ],
+      "faucets": [],
+      "icon": "hskchain",
+      "infoURL": "https://hskchain.net",
+      "name": "HSKChain",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "HashKey EcoPoints",
+        "symbol": "HSK"
+      },
+      "networkId": 177,
+      "parent": {
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": ["https://mainnet.hsk.xyz"],
+      "shortName": "hsk",
+      "title": "HSKChain"
+    },
     "eip155-185": {
       "chain": "ETH",
       "chainId": 185,
@@ -443,6 +472,64 @@
       "status": "active",
       "title": "Soneium mainnet"
     },
+    "eip155-1875": {
+      "chain": "WCH",
+      "chainId": 1875,
+      "explorers": [
+        {
+          "name": "whitechain-explorer",
+          "standard": "EIP3091",
+          "url": "https://explorer.whitechain.io"
+        }
+      ],
+      "faucets": [],
+      "icon": "whitechain",
+      "infoURL": "https://whitechain.io",
+      "name": "Whitechain",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "WhiteBIT Coin",
+        "symbol": "WBT"
+      },
+      "networkId": 1875,
+      "parent": {
+        "bridges": [
+          {
+            "url": "https://bridge.whitechain.io"
+          }
+        ],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": ["https://rpc.whitechain.io", "https://rpc.ankr.com/whitechain"],
+      "shortName": "wch"
+    },
+    "eip155-1923": {
+      "chain": "ETH",
+      "chainId": 1923,
+      "explorers": [
+        {
+          "name": "Swellchain Explorer",
+          "standard": "none",
+          "url": "https://explorer.swellnetwork.io"
+        }
+      ],
+      "faucets": [],
+      "icon": "swell",
+      "infoURL": "https://app.swellnetwork.io/layer2/swell-l2",
+      "name": "Swellchain",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 1923,
+      "rpc": [
+        "https://swell-mainnet.alt.technology",
+        "https://rpc.ankr.com/swell"
+      ],
+      "shortName": "swellchain"
+    },
     "eip155-196": {
       "chain": "X Layer",
       "chainId": 196,
@@ -476,6 +563,109 @@
       ],
       "shortName": "okb",
       "status": "active"
+    },
+    "eip155-20240603": {
+      "chain": "DBK Chain",
+      "chainId": 20240603,
+      "explorers": [
+        {
+          "name": "DBK Chain Explorer",
+          "standard": "EIP3091",
+          "url": "https://scan.dbkchain.io"
+        }
+      ],
+      "faucets": [],
+      "icon": "dbkchain",
+      "infoURL": "https://docs.dbkchain.io",
+      "name": "DBK Chain",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 20240603,
+      "rpc": ["https://rpc.mainnet.dbkchain.io"],
+      "shortName": "dbkchain"
+    },
+    "eip155-2035": {
+      "chain": "ETH",
+      "chainId": 2035,
+      "faucets": [],
+      "infoURL": "https://phala.network",
+      "name": "Phala Network",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 2035,
+      "rpc": ["https://rpc.phala.network"],
+      "shortName": "phala",
+      "status": "incubating"
+    },
+    "eip155-25363": {
+      "chain": "FLUENT",
+      "chainId": 25363,
+      "explorers": [
+        {
+          "name": "Fluent Explorer",
+          "standard": "EIP3091",
+          "url": "https://fluentscan.xyz"
+        }
+      ],
+      "faucets": [],
+      "features": [
+        {
+          "name": "EIP155"
+        },
+        {
+          "name": "EIP1559"
+        }
+      ],
+      "icon": "fluent",
+      "infoURL": "https://www.fluent.xyz/",
+      "name": "Fluent",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 25363,
+      "parent": {
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": ["https://rpc.fluent.xyz"],
+      "shortName": "fluent"
+    },
+    "eip155-254": {
+      "chain": "SWAN",
+      "chainId": 254,
+      "explorers": [
+        {
+          "name": "Swanchain Explorer",
+          "standard": "EIP3091",
+          "url": "https://swanscan.io"
+        }
+      ],
+      "faucets": [],
+      "icon": "swan",
+      "infoURL": "https://swanchain.io/",
+      "name": "Swan Chain Mainnet",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 254,
+      "rpc": [
+        "https://mainnet-rpc.swanchain.org",
+        "https://mainnet-rpc-01.swanchain.org",
+        "https://mainnet-rpc-02.swanchain.org",
+        "https://mainnet-rpc-03.swanchain.org",
+        "https://mainnet-rpc-04.swanchain.org"
+      ],
+      "shortName": "Swan"
     },
     "eip155-255": {
       "chain": "ETH",
@@ -546,6 +736,86 @@
       "rpc": ["https://api.mainnet.abs.xyz"],
       "shortName": "abstract"
     },
+    "eip155-2818": {
+      "chain": "ETH",
+      "chainId": 2818,
+      "explorers": [
+        {
+          "name": "Morph Mainnet Explorer",
+          "standard": "EIP3091",
+          "url": "https://explorer.morph.network"
+        }
+      ],
+      "faucets": [],
+      "infoURL": "https://morph.network",
+      "name": "Morph",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 2818,
+      "parent": {
+        "bridges": [
+          {
+            "url": "https://bridge.morph.network/"
+          }
+        ],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": [
+        "https://rpc-bgw.morph.network",
+        "wss://rpc-bgw.morph.network",
+        "https://rpc.morph.network",
+        "wss://rpc.morph.network",
+        "https://rpc-quicknode.morph.network",
+        "wss://rpc-quicknode.morph.network"
+      ],
+      "shortName": "morph",
+      "slip44": 1,
+      "title": "Morph Mainnet"
+    },
+    "eip155-288": {
+      "chain": "ETH",
+      "chainId": 288,
+      "explorers": [
+        {
+          "name": "Bobascan",
+          "standard": "none",
+          "url": "https://bobascan.com"
+        }
+      ],
+      "faucets": [],
+      "infoURL": "https://boba.network",
+      "name": "Boba Network",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 288,
+      "parent": {
+        "bridges": [
+          {
+            "url": "https://gateway.boba.network"
+          }
+        ],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": [
+        "https://mainnet.boba.network",
+        "https://boba-ethereum.gateway.tenderly.co",
+        "https://gateway.tenderly.co/public/boba-ethereum",
+        "wss://boba-ethereum.gateway.tenderly.co/",
+        "wss://gateway.tenderly.co/public/boba-ethereum",
+        "https://boba-eth.drpc.org",
+        "wss://boba-eth.drpc.org",
+        "https://rpc.swiftnodes.io/rpc/boba?key=${SWIFTNODES_API_KEY}"
+      ],
+      "shortName": "Boba"
+    },
     "eip155-324": {
       "chain": "ETH",
       "chainId": 324,
@@ -588,6 +858,70 @@
         "https://rpc.swiftnodes.io/rpc/zksync?key=${SWIFTNODES_API_KEY}"
       ],
       "shortName": "zksync"
+    },
+    "eip155-328527": {
+      "chain": "ETH",
+      "chainId": 328527,
+      "explorers": [
+        {
+          "name": "Nal Network Explorer",
+          "standard": "EIP3091",
+          "url": "https://scan.nal.network"
+        }
+      ],
+      "faucets": [],
+      "icon": "nal",
+      "infoURL": "https://www.nal.network",
+      "name": "Nal Mainnet",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 328527,
+      "rpc": ["https://rpc.nal.network", "wss://wss.nal.network"],
+      "shortName": "nal"
+    },
+    "eip155-3377": {
+      "chain": "TJR",
+      "chainId": 3377,
+      "explorers": [
+        {
+          "icon": "tajir",
+          "name": "TJRscan",
+          "standard": "EIP3091",
+          "url": "https://tjrscan.com"
+        }
+      ],
+      "faucets": [],
+      "features": [
+        {
+          "name": "EIP155"
+        },
+        {
+          "name": "EIP1559"
+        }
+      ],
+      "icon": "tajir",
+      "infoURL": "https://tajirchain.com",
+      "name": "Tajir Chain",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Tajir",
+        "symbol": "TJR"
+      },
+      "networkId": 3377,
+      "parent": {
+        "bridges": [
+          {
+            "url": "https://bridge.tajirchain.com"
+          }
+        ],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": ["https://rpc.tajirchain.com"],
+      "shortName": "tjr"
     },
     "eip155-34443": {
       "chain": "ETH",
@@ -809,6 +1143,53 @@
       },
       "rpc": ["https://rpc.hemi.network/rpc"],
       "shortName": "hemi",
+      "status": "active"
+    },
+    "eip155-4326": {
+      "chain": "MegaETH",
+      "chainId": 4326,
+      "explorers": [
+        {
+          "name": "MegaETH Etherscan",
+          "standard": "EIP3091",
+          "url": "https://mega.etherscan.io"
+        },
+        {
+          "icon": "blockscout",
+          "name": "MegaETH Blockscout",
+          "standard": "EIP3091",
+          "url": "https://megaeth.blockscout.com"
+        },
+        {
+          "name": "Codex Scan",
+          "standard": "EIP3091",
+          "url": "https://scan.codex.io/mega"
+        }
+      ],
+      "faucets": [],
+      "icon": "megaeth",
+      "infoURL": "https://megaeth.com",
+      "name": "MegaETH Mainnet",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 4326,
+      "parent": {
+        "bridges": [
+          {
+            "url": "https://rabbithole.megaeth.com"
+          }
+        ],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": [
+        "https://mainnet.megaeth.com/rpc",
+        "wss://mainnet.megaeth.com/ws"
+      ],
+      "shortName": "megaeth",
       "status": "active"
     },
     "eip155-4663": {
@@ -1076,6 +1457,31 @@
       "shortName": "syndicate",
       "status": "active"
     },
+    "eip155-5330": {
+      "chain": "ETH",
+      "chainId": 5330,
+      "explorers": [
+        {
+          "name": "seedscout",
+          "standard": "EIP3091",
+          "url": "https://explorer.superseed.xyz"
+        }
+      ],
+      "faucets": [],
+      "icon": "superseed",
+      "infoURL": "https://www.superseed.xyz",
+      "name": "Superseed",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 5330,
+      "rpc": ["https://mainnet.superseed.xyz", "wss://mainnet.superseed.xyz"],
+      "shortName": "sseed",
+      "slip44": 1,
+      "status": "active"
+    },
     "eip155-534352": {
       "chain": "ETH",
       "chainId": 534352,
@@ -1200,6 +1606,39 @@
         "wss://rpc-qnd.inkonchain.com"
       ],
       "shortName": "ink",
+      "status": "active"
+    },
+    "eip155-5734951": {
+      "chain": "ETH",
+      "chainId": 5734951,
+      "explorers": [
+        {
+          "name": "Jovay Explorer",
+          "standard": "none",
+          "url": "https://explorer.jovay.io/l2"
+        }
+      ],
+      "faucets": [],
+      "icon": "jovay",
+      "infoURL": "https://jovay.io",
+      "name": "Jovay Mainnet",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 5734951,
+      "parent": {
+        "bridges": [],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": [
+        "https://rpc.jovay.io",
+        "https://api.zan.top/node/v1/jovay/mainnet/${ZAN_API_KEY}",
+        "wss://api.zan.top/node/ws/v1/jovay/mainnet/${ZAN_API_KEY}"
+      ],
+      "shortName": "jovay",
       "status": "active"
     },
     "eip155-59141": {
@@ -1345,6 +1784,47 @@
       "shortName": "bob",
       "status": "active"
     },
+    "eip155-62050": {
+      "chain": "ETH",
+      "chainId": 62050,
+      "explorers": [
+        {
+          "icon": "optopia",
+          "name": "optopia-scan",
+          "standard": "EIP3091",
+          "url": "https://scan.optopia.ai"
+        }
+      ],
+      "faucets": [],
+      "features": [
+        {
+          "name": "EIP1559"
+        }
+      ],
+      "icon": "optopia",
+      "infoURL": "https://optopia.ai",
+      "name": "Optopia Mainnet",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 62050,
+      "parent": {
+        "bridges": [
+          {
+            "url": "https://bridge.optopia.ai"
+          }
+        ],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": [
+        "https://rpc-mainnet.optopia.ai",
+        "https://rpc-mainnet-2.optopia.ai"
+      ],
+      "shortName": "Optopia"
+    },
     "eip155-6805": {
       "chain": "ETH",
       "chainId": 6805,
@@ -1378,6 +1858,39 @@
       "rpc": ["https://racemainnet.io/"],
       "shortName": "raceeth",
       "slip44": 1
+    },
+    "eip155-685689": {
+      "chain": "Gensyn",
+      "chainId": 685689,
+      "explorers": [
+        {
+          "name": "Gensyn Mainnet Explorer",
+          "standard": "EIP3091",
+          "url": "https://explorer-gensyn-mainnet.t.conduit.xyz"
+        }
+      ],
+      "faucets": [],
+      "icon": "gensyn",
+      "infoURL": "https://gensyn.network/",
+      "name": "Gensyn Mainnet",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 685689,
+      "parent": {
+        "bridges": [
+          {
+            "url": "https://stargate.finance/bridge"
+          }
+        ],
+        "chain": "eip155-1",
+        "type": "L2"
+      },
+      "rpc": ["https://rpc-gensyn-mainnet.t.conduit.xyz"],
+      "shortName": "gensyn-mainnet",
+      "status": "active"
     },
     "eip155-747474": {
       "chain": "katana",
@@ -1472,6 +1985,30 @@
         "https://rpc.swiftnodes.io/rpc/zora?key=${SWIFTNODES_API_KEY}"
       ],
       "shortName": "zora"
+    },
+    "eip155-8008": {
+      "chain": "Polynomial",
+      "chainId": 8008,
+      "explorers": [
+        {
+          "icon": "polynomial",
+          "name": "Polynomial Explorer",
+          "standard": "none",
+          "url": "https://polynomialscan.io"
+        }
+      ],
+      "faucets": [],
+      "icon": "polynomial",
+      "infoURL": "https://polynomial.fi",
+      "name": "Polynomial",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 8008,
+      "rpc": ["https://rpc.polynomial.fi"],
+      "shortName": "polynomial"
     },
     "eip155-81224": {
       "chain": "ETH",
@@ -1636,6 +2173,22 @@
       "shortName": "basesep",
       "slip44": 1
     },
+    "eip155-9134": {
+      "chain": "ETH",
+      "chainId": 9134,
+      "faucets": [],
+      "infoURL": "https://giwa.io",
+      "name": "GIWA",
+      "nativeCurrency": {
+        "decimals": 18,
+        "name": "Ether",
+        "symbol": "ETH"
+      },
+      "networkId": 9134,
+      "rpc": [],
+      "shortName": "giwa",
+      "status": "incubating"
+    },
     "eip155-919": {
       "chain": "ETH",
       "chainId": 919,
@@ -1751,6 +2304,14 @@
         "width": 1024
       }
     ],
+    "dbkchain": [
+      {
+        "format": "png",
+        "height": 1600,
+        "url": "ipfs://bafybeib7ovny3xkl4nr4a5oqvoqwf7dcjtqavydysclfmbavbl2oekhxty",
+        "width": 1600
+      }
+    ],
     "ethereum": [
       {
         "format": "png",
@@ -1759,12 +2320,44 @@
         "width": 1000
       }
     ],
+    "fluent": [
+      {
+        "format": "png",
+        "height": 256,
+        "url": "ipfs://bafkreifzrwo6ctcl3ns5y7jzo3y7lnpg6abfzjiojvbrgrfmwa2tsj4r2y",
+        "width": 256
+      }
+    ],
+    "gensyn": [
+      {
+        "format": "png",
+        "height": 512,
+        "url": "ipfs://QmVqxZEAxThftDE2kVL7yQrBsU5ymLV39JPdWyaYtuVgzM",
+        "width": 512
+      }
+    ],
     "hemi": [
       {
         "format": "png",
         "height": 1200,
         "url": "ipfs://QmfP6GDn5eXFcpWuoiyWn5pjn6PYB7HQhRD8nSko1zR8KD",
         "width": 1200
+      }
+    ],
+    "hskchain": [
+      {
+        "format": "png",
+        "height": 200,
+        "url": "ipfs://bafkreih3bto5rvvbteubflxqta2vxqepdfmpdogr53ib32evohqc2hd254",
+        "width": 200
+      }
+    ],
+    "jovay": [
+      {
+        "format": "png",
+        "height": 256,
+        "url": "ipfs://bafkreif3xfpoojvgf23cf6kxx7q3pgbeqtkiiv3lro23i4lemb3wiodmq4",
+        "width": 256
       }
     ],
     "katana": [
@@ -1807,6 +2400,14 @@
         "width": 225
       }
     ],
+    "megaeth": [
+      {
+        "format": "jpg",
+        "height": 786,
+        "url": "ipfs://bafkreievhokf2f4qzuim42m7ldf2w7mj73vdav52vtlhxek52gczaqcb6e",
+        "width": 786
+      }
+    ],
     "metal": [
       {
         "format": "svg",
@@ -1839,6 +2440,30 @@
         "width": 2160
       }
     ],
+    "nal": [
+      {
+        "format": "png",
+        "height": 640,
+        "url": "ipfs://QmZLZHX18YUswejxo1JFNPx5EwMsVhUwBeBWEcd1JUHAK5",
+        "width": 640
+      }
+    ],
+    "optopia": [
+      {
+        "format": "png",
+        "height": 1000,
+        "url": "ipfs://bafkreid3xv3zkuo2cygwt7vwm5c2aqjbyhy5qxn7xkc66ajhu2mjh2ybki",
+        "width": 1000
+      }
+    ],
+    "polynomial": [
+      {
+        "format": "jpg",
+        "height": 500,
+        "url": "ipfs://bafybeiadb4izxxptk3wy34cam3k2rxgqb2vrzxtltqnp3vwdvd2igwoghu",
+        "width": 500
+      }
+    ],
     "race": [
       {
         "format": "png",
@@ -1863,6 +2488,30 @@
         "width": 512
       }
     ],
+    "superseed": [
+      {
+        "format": "png",
+        "height": 1200,
+        "url": "ipfs://QmVa1MhJhixPzFfvhggQWg8hLtS77vg7QFvQtQGrXbVYSg",
+        "width": 1200
+      }
+    ],
+    "swan": [
+      {
+        "format": "png",
+        "height": 1024,
+        "url": "ipfs://bafkreiduag3kgux5c5a2zdiv3cjcrhwwh3cudc2hxyxufeadpfzhrjbo4u",
+        "width": 1024
+      }
+    ],
+    "swell": [
+      {
+        "format": "png",
+        "height": 640,
+        "url": "ipfs://QmZcZreqE6P7JQCduEkXtni8UTJVjtX1PEiPFm7WpSEPc3",
+        "width": 640
+      }
+    ],
     "syndicate": [
       {
         "format": "png",
@@ -1879,12 +2528,28 @@
         "width": 288
       }
     ],
+    "tajir": [
+      {
+        "format": "png",
+        "height": 256,
+        "url": "ipfs://bafkreicfvcfe2kf67encuvnxva2goya7cpwbfu5wru5ybde57rcdle7qca",
+        "width": 256
+      }
+    ],
     "unichain": [
       {
         "format": "png",
         "height": 512,
         "url": "ipfs://QmWtu564n5T9KhhzKGMEcNWXXume5RzyUu7bARUX6ppHpW",
         "width": 513
+      }
+    ],
+    "whitechain": [
+      {
+        "format": "png",
+        "height": 512,
+        "url": "ipfs://QmNeELax6vjkR9WZVmtggk8cam9xHVABZ4WvQyqkGCJ5qf",
+        "width": 512
       }
     ],
     "xlayer": [
@@ -1931,7 +2596,7 @@
   "schema_version": 1,
   "source": {
     "commit": "9208aeeacc41ec990b8f156434000c4f1ddd95e6",
-    "fetched_at": "2026-12-21T16:58:28.478Z",
+    "fetched_at": "2026-12-28T17:57:23.719Z",
     "ref": "master",
     "repository": "ethereum-lists/chains",
     "url": "https://github.com/ethereum-lists/chains/tree/9208aeeacc41ec990b8f156434000c4f1ddd95e6"
